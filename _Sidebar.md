@@ -1,4 +1,4 @@
-* 홈
+* <a href = "https://github.com/Smilegate-WWW/wow-welcome-webtoon/wiki"> 홈 </a>
 
 ---
 
