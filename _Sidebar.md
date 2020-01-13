@@ -9,4 +9,4 @@
 
 ---
 
-* 위키 & 마크다운 작성법
+* <a href = "https://github.com/Smilegate-WWW/wow-welcome-webtoon/wiki/Markdown"> 마크다운 작성법 </a>
