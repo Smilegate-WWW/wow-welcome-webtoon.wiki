@@ -11,5 +11,6 @@
 ### 2. Framework
 
 ### 3. DB
+ - [Redis](https://github.com/Smilegate-WWW/wow-welcome-webtoon/wiki/Redis)
 
 ### 4. 
