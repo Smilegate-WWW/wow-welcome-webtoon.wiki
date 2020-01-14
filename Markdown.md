@@ -172,6 +172,25 @@ This is a normal paragraph:
     This is a code block.
 end code block.
 
+코드 하이라이트
+```
+```아래와 같이 백틱 3개 뒤에 언어 이름을 넣어주세요.
+
+```javascript
+let sumNumbers = (firstNum, lastNum) => {
+  return firstNum + lastNum;
+};
+sumNumbers(100, 200);
+```　
+```
+
+```javascript
+let sumNumbers = (firstNum, lastNum) => {
+  return firstNum + lastNum;
+};
+sumNumbers(100, 200);
+```
+
 ## 2.5. 수평선```<hr/>```
 아래 줄은 모두 수평선을 만든다. 마크다운 문서를 미리보기로 출력할 때 *페이지 나누기* 용도로 많이 사용한다.
 ```
@@ -260,6 +279,15 @@ __double underscores__
 
 <img src="http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 <img src="http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0" width="40%" height="30%" title="%(비율) 크기 설정" alt="RubberDuck"></img>
+
+## 2.9. 체크박스
+
+```
+- [ ] 은행 가기
+- [x] 강의 듣기
+```
+- [ ] 은행 가기
+- [x] 강의 듣기
 
 [맨 위로 가기](#top)
 ****
