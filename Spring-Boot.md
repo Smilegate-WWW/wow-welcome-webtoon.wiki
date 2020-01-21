@@ -1,4 +1,4 @@
-(2020.01.22 updates) * (eclipse, java v.1.8.0, maven, sts 4.5.0, spring boot 2.2.4)
+(2020.01.22 updates by ji-water) * (eclipse, java v.1.8.0, maven, sts 4.5.0, spring boot 2.2.4)
 
 ----
 
