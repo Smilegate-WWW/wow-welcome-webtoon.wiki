@@ -63,3 +63,74 @@ try(Connection conn = dataSource.getConnection()){
 ```
     
 ## mybatis
+
+
+---
+# spring boot view
+
+ 자바 웹 서비스의 경우 REST API 서버로만 사용하고, View쪽을 따로 개발하는 경우가 많다.
+
+ API로 개발하게되면 ajax 통신이 가능하고 client side를 고려하지 않은 데이터 통신 가능하다.
+
+```
+* ajax (Asynchronous Javascript And Xml) : 전체 페이지를 새로고침하지 않고 일부 데이터만 load
+** https://steemit.com/kr-dev/@igna84/spring-boot-responseentity
+** http://millky.com/@origoni/post/1144
+```
+## JSP
+### pom.xml
+```java
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+<dependency>
+	<groupId>javax.servlet</groupId>
+	<artifactId>jstl</artifactId>
+</dependency>
+<dependency>
+	<groupId>org.apache.tomcat.embed</groupId>
+	<artifactId>tomcat-embed-jasper</artifactId>
+	<scope>provided</scope>
+</dependency>
+```
+### templates
+src/main/webapp/WEB-INF/jsp/.jsp확장자
+```html
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+...
+<h1>Hello! ${name}</h1>
+```
+
+## Velocity
+### pom.xml
+```java
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-velocity</artifactId>
+</dependency>
+```
+### templates
+src/main/resources/templates/.vm 확장자
+```html
+<h1>Hello! ${name}</h1>
+```
+
+## Thymeleaf
+### pom.xml
+```java
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-thymeleaf</artifactId>
+</dependency>
+```
+
+### templates
+src/main/resources/templates/.html 확장자
+```html
+<html xmlns:th="http://www.thymeleaf.org">
+...
+<h1>Hello! <span th:text="${name}">${name}</span></h1>
+```
+
+----
