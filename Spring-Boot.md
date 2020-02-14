@@ -3,13 +3,21 @@
 ----
 
 # spring boot project 만들기
-## eclipse 
+## eclipse (maven)
 1. eclipse IDE install
 2. eclipse marketplace > STS 4.5.0.RELEASE install
     > spring legacy project 생성하려면 add on 추가 설치 필요 (boot project는 skip가능)
 3. file > new > other > spring starter project > maven 
 4. project dependencies > 필요한 depedency 선택
     > lombok, spring web, jdbc, mysql driver, thymeleaf ...
+
+## eclipse (gradle>
+1. eclipse IDE install
+2. eclipse marketplace > STS 4.5.0. RELEASE install
+3. gradle 설치 (gradle releases > v.4.10.3 complete)
+4. gradle 환경설정 (https://lee-mandu.tistory.com/337?category=715433)
+*5. lombok 설치 (https://projectlombok.org/download > https://countryxide.tistory.com/16)
+ 
 ## IntelliJ
 1. 
 
